@@ -1,0 +1,6 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "implementation": "CPython",
+  "purpose": "Environment used for package table checks and Python figure helpers"
+}

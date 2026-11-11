@@ -1,0 +1,17 @@
+,Lepidoptera,Auchenorrhyncha,Heteroptera,Carabidae,Araneae,Formicidae,Hymenoptera_Parasitoid,Tenebrionidae,Tachinidae,Anthomyiidae,Bombyliidae
+Resources: Living plant material,0.71429,1,1,0,0,0.5,0.16667,0.16667,0,0.16667,0.16667
+Resources: Leaf and root litter,0.14286,0,0,0,0,0,0,0.16667,0,0,0
+Resources: Soil organic matter,0,0,0,0,0,0,0,0,0,0,0
+Resources: Bacteria,0,0,0,0,0,0,0,0,0,0,0
+Resources: Fungi,0.14286,0,0,0.16667,0,0,0,0.16667,0,0.83333,0
+Lepidoptera,0,0,0,0,0,0,0.0016,0,0.00448,0,0
+Auchenorrhyncha,0,0,0,0,0,0,0.00505,0,0.00392,0,0
+Heteroptera,0,0,0,0.09254,0.27049,0.01405,0.09881,0.00978,0.06208,0,0.0148
+Carabidae,0,0,0,0.0705,0.11889,0.01374,0.01873,0.00598,0.01931,0,0.00799
+Araneae,0,0,0,0,0,0,0,0,0,0,0
+Formicidae,0,0,0,0,0,0,0.00291,0,0.0016,0,0
+Hymenoptera_Parasitoid,0,0,0,0.58107,0.61063,0.44645,0.59509,0.42671,0.61402,0,0.72171
+Tenebrionidae,0,0,0,0.00194,0,0,0.019,0,0.01361,0,0
+Tachinidae,0,0,0,0.08728,0,0.02576,0.08893,0.05753,0.27204,0,0.08883
+Anthomyiidae,0,0,0,0,0,0,0.00321,0,0.00895,0,0
+Bombyliidae,0,0,0,0,0,0,0,0,0,0,0

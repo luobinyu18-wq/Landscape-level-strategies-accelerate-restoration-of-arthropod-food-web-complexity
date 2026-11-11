@@ -1,0 +1,10 @@
+{
+  "variable": "Distance",
+  "interpretation": "Arithmetic mean distance from restored grassland to semi-natural habitat patches within 500 m",
+  "unit": "m",
+  "aggregation": "Unweighted arithmetic mean across semi-natural habitat patches",
+  "inclusion": "Distance > 0",
+  "n_included": 42,
+  "n_excluded_zero_distance": 8,
+  "zeros_coincide_with_zero_cover": true
+}

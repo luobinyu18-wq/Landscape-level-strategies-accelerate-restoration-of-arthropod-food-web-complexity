@@ -1,0 +1,5 @@
+"MetabolicType","Reference","a","PerMass_Exponent","E","ln_i0_watt","Boltzmann_eVK"
+"Arachnida","Ehnes et al. 2011",0.5653,-0.4347,0.7093,20.297,8.62e-05
+"Chilopoda","Ehnes et al. 2011",0.5581,-0.4419,0.803,23.919,8.62e-05
+"Insecta","Ehnes et al. 2011",0.7589,-0.2411,0.6574,19.026,8.62e-05
+"Progoneata","Ehnes et al. 2011",0.5713,-0.4287,0.67,18.105,8.62e-05

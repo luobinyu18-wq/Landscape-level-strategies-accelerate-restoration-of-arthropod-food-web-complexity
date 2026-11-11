@@ -1,0 +1,5 @@
+args <- commandArgs(TRUE)
+stopifnot(length(args)==1L)
+root <- normalizePath(args[1],mustWork=TRUE)
+status <- system2(file.path(R.home("bin"),"Rscript"),c(shQuote(file.path(dirname(root),"01_Primary_recovery/code/run_sensitivity_models.R")),shQuote(dirname(root)),shQuote("fixed_mean")))
+if(status!=0L)stop("Recovery sensitivity fit failed")

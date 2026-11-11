@@ -1,0 +1,16 @@
+,Auchenorrhyncha,Heteroptera,Carabidae,Geotrupidae,Canopy.Coleoptera_Curculionidae,Araneae,Hymenoptera_Parasitoid,Tenebrionidae,Tachinidae,Syrphidae
+Resources: Living plant material,1,1,0,0.3125,1,0,0.16667,0.16667,0,0.5
+Resources: Leaf and root litter,0,0,0,0.3125,0,0,0,0.16667,0,0
+Resources: Soil organic matter,0,0,0,0,0,0,0,0,0,0
+Resources: Bacteria,0,0,0,0.0625,0,0,0,0,0,0
+Resources: Fungi,0,0,0.16667,0.3125,0,0,0,0.16667,0,0
+Auchenorrhyncha,0,0,0,0,0,0.55604,0.09725,0.04196,0,0
+Heteroptera,0,0,0.04662,0,0,0.10836,0.13169,0.08338,0,0
+Carabidae,0,0,0,0,0,0,0.00397,0.00018,0,0
+Geotrupidae,0,0,0,0,0,0,0.00142,0,0,0
+Canopy.Coleoptera_Curculionidae,0,0,0,0,0,0,0.00199,0,0,0
+Araneae,0,0,0,0,0,0,0.00064,0,0,0
+Hymenoptera_Parasitoid,0,0,0.78671,0,0,0.26613,0.51343,0.33977,1,0
+Tenebrionidae,0,0,0,0,0,0.06946,0.07698,0.03471,0,0
+Tachinidae,0,0,0,0,0,0,0.00487,0,0,0
+Syrphidae,0,0,0,0,0,0,0.0011,0,0,0

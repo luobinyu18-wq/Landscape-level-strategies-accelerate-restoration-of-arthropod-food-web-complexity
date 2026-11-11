@@ -1,0 +1,24 @@
+
+suppressPackageStartupMessages(library(rstan))
+args<-commandArgs(trailingOnly=TRUE);stopifnot(length(args)==1)
+root<-normalizePath(args[1]);f<-readRDS(file.path(root,'fits/distributional_AIG.rds'))
+dd<-as.matrix(f$fit)
+r<-subset(read.csv(file.path(root,'results/conditional_residuals.csv')),model=='landscape_target')
+p<-subset(read.csv(file.path(root,'results/posterior_predictive_checks.csv')),model=='landscape_target')
+d<-f$diagnostics$summary
+facts<-do.call(rbind,lapply(1:2,function(gi){
+  g<-c('high','low')[gi];x<-subset(r,landscape==g);z<-subset(p,landscape==g)
+  sig<-apply(dd[,sprintf('sigma_y[%d,%d]',gi,1:16),drop=FALSE],2,median)
+  data.frame(landscape=g,n=nrow(x),posterior_draws=nrow(dd),chains=f$chains,
+    retained_iterations_per_chain=f$iterations-f$warmup,
+    max_rhat=d$max_rhat,min_bulk=d$min_ess_bulk,min_tail=d$min_ess_tail,
+    divergences=d$divergences,depth_hits=d$depth_hits,min_ebfmi=d$min_ebfmi,
+    mean_residual=mean(x$residual),RMSE=sqrt(mean(x$residual^2)),sigma_min=min(sig),sigma_max=max(sig),
+    coverage=mean(x$observed>=x$predictive_lower&x$observed<=x$predictive_upper),
+    attr_coverage_min=min(z$coverage95),attr_coverage_max=max(z$coverage95),
+    mean_out=sum(!z$mean_in_95_interval),sd_out=sum(!z$SD_in_95_interval))
+}))
+write.csv(facts,file.path(root,'results/primary_diagnostics.csv'),row.names=FALSE)
+exceptions<-p[!p$mean_in_95_interval|!p$SD_in_95_interval,]
+write.csv(exceptions,file.path(root,'results/primary_predictive_exceptions.csv'),row.names=FALSE)
+print(facts);print(exceptions)

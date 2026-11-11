@@ -1,0 +1,47 @@
+item,component,data,command,working_directory,output
+Energy-flux calculation,Feeding preferences and energy budgets,27_Energy_flux/inputs/,Rscript run_energy_flux.R,27_Energy_flux,27_Energy_flux/generated/
+Figure 1,Map and photographs,07_Spatial_diagnostics/inputs/;08_Chronosequence_covariates/inputs/,,,
+Figure 2,Network panels,09_Food_web_resolution/inputs/saved_flux_edges.csv;09_Food_web_resolution/inputs/plot_guild_inputs.csv,,,
+Figure 2,Stacked bars and observations,10_Statistics_data_display/figure2/inputs/,python3 code/redraw_figure2.py --scale 2 --unit-label 'Total energy flux (μW m⁻²)',10_Statistics_data_display/figure2,10_Statistics_data_display/figure2/figures/
+Figure 2,Final bar layout,10_Statistics_data_display/figure2/inputs/,,,10_Statistics_data_display/figure2/figures/Figure_2.pdf
+Figure 3,All panels,01_Primary_recovery/inputs/;01_Primary_recovery/fits/,Rscript run_recovery.R --figures,01_Primary_recovery,01_Primary_recovery/figures/Figure_3.pdf
+Figure 4,All panels,01_Primary_recovery/inputs/;01_Primary_recovery/fits/,Rscript code/export_primary_figures.R .,01_Primary_recovery,01_Primary_recovery/figures/Figure_4.pdf
+Supplementary Figure 1,Landscape distributions,15_Extended_figures/inputs/Heterogeneity.csv,"Rscript ""Extended figure.R"" --task=landscape",15_Extended_figures,15_Extended_figures/generated/landscape/
+Supplementary Figure 2,Restored-plot networks,09_Food_web_resolution/inputs/saved_flux_edges.csv;09_Food_web_resolution/inputs/plot_guild_inputs.csv,,,
+Supplementary Figure 3,Hill diversity,00_Raw_arthropods/data/Arthropod_abundance_body_length.csv;26_Hill_numbers/results/current/,Rscript code/plot_hill_numbers.R,26_Hill_numbers,26_Hill_numbers/figures/Supplementary_Figure_3_Hill_numbers.pdf
+Supplementary Figure 4,Trait diversity,24_Additional_source_data/data/Trait_diversity.csv,,,
+Supplementary Figure 5,Continuous cover associations,15_Extended_figures/inputs/Heterogeneity.csv,"Rscript ""Extended figure.R"" --task=cover --fit",15_Extended_figures,15_Extended_figures/generated/cover/
+Supplementary Figure 6,a and b,15_Extended_figures/inputs/Herbivore-Plant.csv;15_Extended_figures/inputs/Taxa-Abundance.csv,"Rscript ""Extended figure.R"" --task=taxa",15_Extended_figures,15_Extended_figures/generated/taxa/
+Supplementary Figure 6,c,23_Herbivore_plant_sankey/inputs/Feeding_relationships.xlsx,Rscript code/plot_feeding_sankey.R,23_Herbivore_plant_sankey,23_Herbivore_plant_sankey/figures/Herbivore_plant_sankey.pdf
+Supplementary Figure 7,Order richness and abundance,00_Raw_arthropods/data/Arthropod_abundance_body_length.csv;15_Extended_figures/inputs/Taxon-orders.csv,"Rscript ""Extended figure.R"" --task=orders",15_Extended_figures,15_Extended_figures/generated/taxa/
+Supplementary Figure 8,Structure and robustness regressions,15_Extended_figures/inputs/Heterogeneity.csv,"Rscript ""Extended figure.R"" --task=structure",15_Extended_figures,15_Extended_figures/generated/structure/
+Supplementary Figure 9,Hierarchical partitioning,15_Extended_figures/inputs/Heterogeneity.csv,"Rscript ""Extended figure.R"" --task=partitioning",15_Extended_figures,15_Extended_figures/generated/partitioning/
+Supplementary Figure 10,AUC parameter curves,13_Robustness/inputs/,"Rscript ""Extended figure.R"" --task=auc --auc-input=../13_Robustness/results/simulation/auc_simulation_summary.csv",15_Extended_figures,15_Extended_figures/generated/auc/
+Supplementary Figure 11,AUC parameter curves,13_Robustness/inputs/,"Rscript ""Extended figure.R"" --task=auc --auc-input=../13_Robustness/results/simulation/auc_simulation_summary.csv",15_Extended_figures,15_Extended_figures/generated/auc/
+Supplementary Figure 12,Ascending-biomass versus random lnRR,13_Robustness/removal_comparison/original_ascending_lnrr/marginalized_intervals/results/,Rscript original_ascending_lnrr/marginalized_intervals/code/plot_current_lnrr.R .,13_Robustness/removal_comparison,13_Robustness/removal_comparison/figures/Supplementary_Fig_12.pdf
+Supplementary Figure 13,Rewiring schematic,,,,
+Supplementary Figure 14,Prior sensitivity,02_Prior_sensitivity/fits/;01_Primary_recovery/fits/,Rscript code/plot_prior_sensitivity.R .,02_Prior_sensitivity,02_Prior_sensitivity/figures/Supplementary_Fig_14.pdf
+Supplementary Figure 15,Prior sensitivity,02_Prior_sensitivity/fits/;01_Primary_recovery/fits/,Rscript code/plot_prior_sensitivity.R .,02_Prior_sensitivity,02_Prior_sensitivity/figures/Supplementary_Fig_15.pdf
+Supplementary Figure 16,Recovery functions,03_model_forms/fits/;01_Primary_recovery/fits/,Rscript code/summarize_forms.R . plot,03_model_forms,03_model_forms/figures/Supplementary_Fig_16.pdf
+Supplementary Figure 17,Cover-threshold recovery times,04_Cover_thresholds/results/,Rscript code/plot_thresholds.R .,04_Cover_thresholds,04_Cover_thresholds/figures/Supplementary_Fig_17.pdf
+Supplementary Figure 18,Cover-threshold recovery rates,04_Cover_thresholds/results/,Rscript code/plot_thresholds.R .,04_Cover_thresholds,04_Cover_thresholds/figures/Supplementary_Fig_18.pdf
+Supplementary Figure 19,Continuous cover and recovery rates,06_Continuous_cover/data/,Rscript code/plot_continuous_cover.R,06_Continuous_cover,06_Continuous_cover/figures/Supplementary_Fig_19.pdf
+Supplementary Figure 20,Spatial residual diagnostics,07_Spatial_diagnostics/results/,Rscript code/plot_spatial_diagnostics.R,07_Spatial_diagnostics,07_Spatial_diagnostics/figures/Supplementary_Fig_20.pdf
+Supplementary Figure 21,Intact-reference mean plus/minus SD,05_AIG_SD_sensitivity/results/,Rscript code/plot_aig_sensitivity.R .,05_AIG_SD_sensitivity,05_AIG_SD_sensitivity/figures/T90_AIG_sensitivity.pdf
+Supplementary Figure 22,Chronosequence covariates,08_Chronosequence_covariates/inputs/;08_Chronosequence_covariates/results/,Rscript code/plot_chronosequence.R .,08_Chronosequence_covariates,08_Chronosequence_covariates/figures/Restoration_age_covariate_checks.pdf
+Supplementary Figure 23,Food-web resolution,09_Food_web_resolution/results/,Rscript code/plot_resolution_sensitivity.R .,09_Food_web_resolution,09_Food_web_resolution/figures/Food_web_resolution_sensitivity.pdf
+Supplementary Figure 24,Exclusion of young plots,12_Young_plot_exclusion/results/,Rscript code/plot_exclusion_combined.R .,12_Young_plot_exclusion,12_Young_plot_exclusion/figures/Supplementary_Figure_24_young_plot_exclusion.pdf
+Supplementary Figure 25,Observed and null slopes,18_Null_network_slopes/results/,Rscript code/compare_and_plot.R,18_Null_network_slopes,18_Null_network_slopes/figures/Observed_null_network_slopes.pdf
+Supplementary Figure 26,Adjusted robustness associations,13_Robustness/covariate_analysis/results/,Rscript code/make_figures.R,13_Robustness/covariate_analysis,13_Robustness/covariate_analysis/figures/Robustness_structure_covariates.pdf
+Supplementary Figure 27,Elevation sensitivity,19_Elevation_sensitivity/results/,Rscript code/plot_elevation_sensitivity.R .,19_Elevation_sensitivity,19_Elevation_sensitivity/figures/Elevation_sensitivity_comparison.pdf
+Supplementary Figure 28,Habitat diversity,20_Landscape_diversity/inputs/;20_Landscape_diversity/fits/,Rscript code/summarize_landscape_diversity.R .,20_Landscape_diversity,20_Landscape_diversity/figures/Landscape_cover_diversity_effects.pdf
+Supplementary Figure 29,Habitat composition,21_Landscape_composition/inputs/;21_Landscape_composition/fits/,Rscript code/summarize_landscape_composition.R .,21_Landscape_composition,21_Landscape_composition/figures/Landscape_cover_composition_effects.pdf
+Supplementary Figure 30,Mean habitat distance,22_Landscape_distance/inputs/;22_Landscape_distance/fits/,Rscript code/summarize_landscape_distance.R .,22_Landscape_distance,22_Landscape_distance/figures/Landscape_cover_distance_effects.pdf
+Supplementary Table 1,Attribute definitions,,,,
+Supplementary Table 2a,Ecological classification and references,09_Food_web_resolution/inputs/plot_guild_inputs.csv,,,
+Supplementary Table 2b,Guild traits and elemental parameters,09_Food_web_resolution/inputs/plot_guild_inputs.csv;09_Food_web_resolution/inputs/group_mapping_15_29_58.csv,,,
+Supplementary Table 3,Primary-model diagnostics,01_Primary_recovery/fits/,Rscript code/primary_diagnostic_facts.R .,01_Primary_recovery,01_Primary_recovery/results/primary_diagnostics.csv;01_Primary_recovery/results/posterior_predictive_checks.csv
+Supplementary Table 4,Cross-validation,03_model_forms/fits/,Rscript code/score_cv.R .,03_model_forms,03_model_forms/results/CV_model_comparison.csv
+Supplementary Table 5,Degraded-baseline comparisons,10_Statistics_data_display/resistance/degraded_plot_observations.csv,python3 resistance/run_resistance_permutation.py,10_Statistics_data_display,10_Statistics_data_display/resistance/resistance_exact_permutation_results.csv
+Supplementary Table 6,Intact-reference comparisons,01_Primary_recovery/inputs/intact_plot_values.csv;01_Primary_recovery/inputs/intact_landscape.csv,python3 intact_reference/compare_intact_references.py,10_Statistics_data_display,10_Statistics_data_display/intact_reference/Supplementary_Table_6.csv
+Supplementary Table 7,Recovery target thresholds,01_Primary_recovery/fits/,Rscript code/summarize_target_thresholds.R .,11_Recovery_target_thresholds,11_Recovery_target_thresholds/results/threshold_recovery_summary.csv

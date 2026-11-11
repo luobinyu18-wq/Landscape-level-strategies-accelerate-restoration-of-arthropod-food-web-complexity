@@ -1,0 +1,5 @@
+"variant","mean_rate_prior_sd","among_attribute_prior_scale"
+"baseline",0.02,0.01
+"broader_mu",0.1,0.01
+"broader_sigma",0.02,0.05
+"broader_both",0.1,0.05

@@ -1,0 +1,135 @@
+[
+  {
+    "left": [
+      "Apocrita_other"
+    ],
+    "right": [
+      "Bombus"
+    ],
+    "distance": 0.0
+  },
+  {
+    "left": [
+      "Apocrita_other",
+      "Bombus"
+    ],
+    "right": [
+      "Tenthredinidae"
+    ],
+    "distance": 0.0
+  },
+  {
+    "left": [
+      "Bombyliidae"
+    ],
+    "right": [
+      "Hymenoptera_Parasitoid"
+    ],
+    "distance": 0.0
+  },
+  {
+    "left": [
+      "Canopy.Coleoptera_Curculionidae"
+    ],
+    "right": [
+      "Chrysomelidae"
+    ],
+    "distance": 0.05208333333333333
+  },
+  {
+    "left": [
+      "Canopy.Coleoptera_Staphylinidae"
+    ],
+    "right": [
+      "Carabidae"
+    ],
+    "distance": 0.05208333333333333
+  },
+  {
+    "left": [
+      "Anthomyiidae"
+    ],
+    "right": [
+      "Lepidoptera"
+    ],
+    "distance": 0.0625
+  },
+  {
+    "left": [
+      "Asilidae"
+    ],
+    "right": [
+      "Diptera_omnivore"
+    ],
+    "distance": 0.10416666666666667
+  },
+  {
+    "left": [
+      "Canopy.Coleoptera_Staphylinidae",
+      "Carabidae"
+    ],
+    "right": [
+      "Silphidae"
+    ],
+    "distance": 0.13541666666666666
+  },
+  {
+    "left": [
+      "Auchenorrhyncha"
+    ],
+    "right": [
+      "Canopy.Coleoptera_Curculionidae",
+      "Chrysomelidae"
+    ],
+    "distance": 0.1875
+  },
+  {
+    "left": [
+      "Anthomyiidae",
+      "Lepidoptera"
+    ],
+    "right": [
+      "Canopy.Coleoptera_Scarabaeidae"
+    ],
+    "distance": 0.19791666666666669
+  },
+  {
+    "left": [
+      "Asilidae",
+      "Diptera_omnivore"
+    ],
+    "right": [
+      "Syrphidae"
+    ],
+    "distance": 0.19791666666666669
+  },
+  {
+    "left": [
+      "Coccinellidae"
+    ],
+    "right": [
+      "Orthoptera"
+    ],
+    "distance": 0.25
+  },
+  {
+    "left": [
+      "Bombyliidae",
+      "Hymenoptera_Parasitoid"
+    ],
+    "right": [
+      "Tachinidae"
+    ],
+    "distance": 0.3125
+  },
+  {
+    "left": [
+      "Canopy.Coleoptera_Elateridae"
+    ],
+    "right": [
+      "Coccinellidae",
+      "Orthoptera"
+    ],
+    "distance": 0.53125
+  }
+]

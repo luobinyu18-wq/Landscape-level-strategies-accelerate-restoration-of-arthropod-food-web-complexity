@@ -1,0 +1,19 @@
+,Lepidoptera,Auchenorrhyncha,Heteroptera,Diptera_omnivore,Carabidae,Geotrupidae,Canopy.Coleoptera_Curculionidae,Hymenoptera_Parasitoid,Bombus,Tenebrionidae,Tachinidae,Syrphidae,Anthomyiidae
+Resources: Living plant material,0.71429,1,1,0.04545,0,0.3125,1,0.16667,1,0.16667,0,0.5,0.16667
+Resources: Leaf and root litter,0.14286,0,0,0.22727,0,0.3125,0,0,0,0.16667,0,0,0
+Resources: Soil organic matter,0,0,0,0,0,0,0,0,0,0,0,0,0
+Resources: Bacteria,0,0,0,0,0,0.0625,0,0,0,0,0,0,0
+Resources: Fungi,0.14286,0,0,0.22727,0.16667,0.3125,0,0,0,0.16667,0,0,0.83333
+Lepidoptera,0,0,0,0,0,0,0,0,0,0,0,0,0
+Auchenorrhyncha,0,0,0,0,0,0,0,0,0,0,0.07115,0,0
+Heteroptera,0,0,0,0,0.49337,0,0,0.18116,0,0,0.13392,0,0
+Diptera_omnivore,0,0,0,0,0,0,0,0,0,0,0.0067,0,0
+Carabidae,0,0,0,0,0,0,0,0,0,0,0,0,0
+Geotrupidae,0,0,0,0,0,0,0,0,0,0,0,0,0
+Canopy.Coleoptera_Curculionidae,0,0,0,0,0,0,0,0,0,0,0,0,0
+Hymenoptera_Parasitoid,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bombus,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tenebrionidae,0,0,0,0,0,0,0,0,0,0,0,0,0
+Tachinidae,0,0,0,0,0.33996,0,0,0.65217,0,0,0.71649,0,0
+Syrphidae,0,0,0,0,0,0,0,0,0,0,0,0,0
+Anthomyiidae,0,0,0,0,0,0,0,0,0,0,0.07174,0,0

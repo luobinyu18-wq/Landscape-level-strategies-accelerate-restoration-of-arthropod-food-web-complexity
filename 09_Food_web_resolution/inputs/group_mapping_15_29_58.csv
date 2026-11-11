@@ -1,0 +1,30 @@
+original_group,coarse_group,coarse_members,compartment,metabolic_type,fine_small,fine_large
+Anthomyiidae,C01,Anthomyiidae + Canopy.Coleoptera_Scarabaeidae + Lepidoptera,Canopy arthropods,Insecta,Anthomyiidae__small,Anthomyiidae__large
+Canopy.Coleoptera_Scarabaeidae,C01,Anthomyiidae + Canopy.Coleoptera_Scarabaeidae + Lepidoptera,Canopy arthropods,Insecta,Canopy.Coleoptera_Scarabaeidae__small,Canopy.Coleoptera_Scarabaeidae__large
+Lepidoptera,C01,Anthomyiidae + Canopy.Coleoptera_Scarabaeidae + Lepidoptera,Canopy arthropods,Insecta,Lepidoptera__small,Lepidoptera__large
+Apocrita_other,C02,Apocrita_other + Bombus + Tenthredinidae,Canopy arthropods,Insecta,Apocrita_other__small,Apocrita_other__large
+Bombus,C02,Apocrita_other + Bombus + Tenthredinidae,Canopy arthropods,Insecta,Bombus__small,Bombus__large
+Tenthredinidae,C02,Apocrita_other + Bombus + Tenthredinidae,Canopy arthropods,Insecta,Tenthredinidae__small,Tenthredinidae__large
+Araneae,C03,Araneae,Ground-active arthropods,Arachnida,Araneae__small,Araneae__large
+Asilidae,C04,Asilidae + Diptera_omnivore + Syrphidae,Canopy arthropods,Insecta,Asilidae__small,Asilidae__large
+Diptera_omnivore,C04,Asilidae + Diptera_omnivore + Syrphidae,Canopy arthropods,Insecta,Diptera_omnivore__small,Diptera_omnivore__large
+Syrphidae,C04,Asilidae + Diptera_omnivore + Syrphidae,Canopy arthropods,Insecta,Syrphidae__small,Syrphidae__large
+Auchenorrhyncha,C05,Auchenorrhyncha + Canopy.Coleoptera_Curculionidae + Chrysomelidae,Canopy arthropods,Insecta,Auchenorrhyncha__small,Auchenorrhyncha__large
+Canopy.Coleoptera_Curculionidae,C05,Auchenorrhyncha + Canopy.Coleoptera_Curculionidae + Chrysomelidae,Canopy arthropods,Insecta,Canopy.Coleoptera_Curculionidae__small,Canopy.Coleoptera_Curculionidae__large
+Chrysomelidae,C05,Auchenorrhyncha + Canopy.Coleoptera_Curculionidae + Chrysomelidae,Canopy arthropods,Insecta,Chrysomelidae__small,Chrysomelidae__large
+Bombyliidae,C06,Bombyliidae + Hymenoptera_Parasitoid + Tachinidae,Canopy arthropods,Insecta,Bombyliidae__small,Bombyliidae__large
+Hymenoptera_Parasitoid,C06,Bombyliidae + Hymenoptera_Parasitoid + Tachinidae,Canopy arthropods,Insecta,Hymenoptera_Parasitoid__small,Hymenoptera_Parasitoid__large
+Tachinidae,C06,Bombyliidae + Hymenoptera_Parasitoid + Tachinidae,Canopy arthropods,Insecta,Tachinidae__small,Tachinidae__large
+Canopy.Coleoptera_Elateridae,C07,Canopy.Coleoptera_Elateridae + Coccinellidae + Orthoptera,Canopy arthropods,Insecta,Canopy.Coleoptera_Elateridae__small,Canopy.Coleoptera_Elateridae__large
+Coccinellidae,C07,Canopy.Coleoptera_Elateridae + Coccinellidae + Orthoptera,Canopy arthropods,Insecta,Coccinellidae__small,Coccinellidae__large
+Orthoptera,C07,Canopy.Coleoptera_Elateridae + Coccinellidae + Orthoptera,Canopy arthropods,Insecta,Orthoptera__small,Orthoptera__large
+Canopy.Coleoptera_Staphylinidae,C08,Canopy.Coleoptera_Staphylinidae + Carabidae + Silphidae,Ground-active arthropods,Insecta,Canopy.Coleoptera_Staphylinidae__small,Canopy.Coleoptera_Staphylinidae__large
+Carabidae,C08,Canopy.Coleoptera_Staphylinidae + Carabidae + Silphidae,Ground-active arthropods,Insecta,Carabidae__small,Carabidae__large
+Silphidae,C08,Canopy.Coleoptera_Staphylinidae + Carabidae + Silphidae,Ground-active arthropods,Insecta,Silphidae__small,Silphidae__large
+Canopy_Araneae,C09,Canopy_Araneae,Canopy arthropods,Arachnida,Canopy_Araneae__small,Canopy_Araneae__large
+Chilopoda,C10,Chilopoda,Ground-active arthropods,Chilopoda,Chilopoda__small,Chilopoda__large
+Diplopoda,C11,Diplopoda,Ground-active arthropods,Progoneata,Diplopoda__small,Diplopoda__large
+Formicidae,C12,Formicidae,Ground-active arthropods,Insecta,Formicidae__small,Formicidae__large
+Geotrupidae,C13,Geotrupidae,Ground-active arthropods,Insecta,Geotrupidae__small,Geotrupidae__large
+Heteroptera,C14,Heteroptera,Canopy arthropods,Insecta,Heteroptera__small,Heteroptera__large
+Tenebrionidae,C15,Tenebrionidae,Ground-active arthropods,Insecta,Tenebrionidae__small,Tenebrionidae__large

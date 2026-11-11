@@ -1,0 +1,4 @@
+import_name,distribution,version
+matplotlib,matplotlib,3.10.8
+numpy,numpy,2.5.4
+pandas,pandas,2.2.3

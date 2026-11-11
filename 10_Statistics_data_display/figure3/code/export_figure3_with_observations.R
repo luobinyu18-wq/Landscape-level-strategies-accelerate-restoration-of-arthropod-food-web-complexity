@@ -1,0 +1,7 @@
+args <- commandArgs(trailingOnly=TRUE)
+stopifnot(length(args)==2L)
+model_dir <- normalizePath(args[1],mustWork=TRUE)
+script <- file.path(model_dir,'code/export_figure3_with_observations.R')
+stopifnot(file.exists(script))
+status <- system2(file.path(R.home('bin'),'Rscript'),shQuote(c(script,args)))
+if(status!=0L)stop('Figure 3 export failed.')
